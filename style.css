@@ -1,25 +1,190 @@
-*{
-margin: o;
-font-family: arial;
-border:border-box;
-}
-.navbar{
-    height: 60px;
-    width:100%;
-    background-color:#0f1111;
-    color: white;
-    
-}
-.nav{
-    height: 50px;
-    width:100px;
-     
-}
-.logo{
-    background-image: url("amaz.png");
-    background-size: cover;
-    background-color: #0f1111;
-    height:50px;
-    width:100px;
-    
-}
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone</title>
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial;
+        }
+        .navbar{
+            height:60px;
+            background-color:#0f1111;
+            color:white;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            padding:0 15px;
+        }
+        .nav-logo .logo{
+            background-image:url('12.png');
+            background-size:cover;
+            height:40px;
+            width:100px;
+        }
+        .border{
+            padding:5px;
+            cursor:pointer;
+
+        }
+        .border:hover{
+            border:2px solid whitesmoke;
+             border-radius: 3%;
+        }
+        .nav-address p{
+            margin:0;
+            font-size:12px;
+        }
+        .add-second{
+            font-weight:400;
+        }
+        .nav-search{
+            display:flex;
+            flex:2;
+            margin:0 15px;
+            max-width:600px;
+        }
+        .nav-search select{
+            padding:5px;
+            border:none;
+        }
+        .nav-search input{
+            flex:1;
+            padding:7px;
+            border:none;
+        }
+        .search-icon{
+            background:#febd69;
+            padding:7px 12px;
+            cursor:pointer;
+        }
+        .nav-signin span, .nav-return span{
+            font-size:12px;
+        }
+        .nav-second{
+            font-weight:bold;
+        }
+        .nav-cart{
+            font-weight:bold;
+        }
+
+        .panel{
+            background:#222f3d;
+            color:white;
+            display:flex;
+            align-items:center;
+            padding:10px;
+            gap:15px;
+        }
+        .panel-ops p{
+            display:inline;
+            margin:0 10px;
+            cursor:pointer;
+        }
+
+        .hero-section{
+            background-image:url('hero.background.jpg');
+            background-size:cover;
+            height:350px;
+            display:flex;
+            align-items:flex-end;
+            justify-content:center;
+        }
+        .hero-msg{
+            background:white;
+            padding:10px;
+            margin-bottom:25px;
+        }
+
+        .shop-section{
+            
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:space-evenly;
+            background:#e3e6e6;
+            padding:20px;
+        }
+        .box{
+            background:white;
+            height:300px;
+            width:22%;
+            margin:10px;
+            padding:15px;
+        }
+        .box-img{
+            height:200px;
+            background-size:cover;
+            margin:10px 0;
+        }
+
+        footer{
+            margin-top:20px;
+        }
+        .foot-panel1{
+            background:#37475a;
+            color:white;
+            text-align:center;
+            padding:10px;
+            cursor:pointer;
+        }
+        .foot-panel2{
+            background:#222f3d;
+            color:white;
+            display:flex;
+            justify-content:space-evenly;
+            padding:20px;
+        }
+        .foot-panel2 ul p{
+            font-weight:bold;
+        }
+        .foot-panel2 ul a{
+            display:block;
+            font-size:14px;
+            margin:5px 0;
+            cursor:pointer;
+        }
+        .foot-panel3{
+            background:#222f3d;
+            display:flex;
+            justify-content:center;
+            padding:15px;
+        }
+        .foot-panel3 .logo{
+            
+            background-size:cover;
+            height:40px;
+            width:100px;
+        }
+        .foot-panel4{
+            background:#0f1111;
+            color:white;
+            text-align:center;
+            padding:10px;
+            font-size:14px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="navbar">
+
+            <!-- Logo -->
+            <div class="nav-logo border">
+                <div class="logo"></div>
+            </div>
+
+            <!-- Location -->
+            <div class="nav-address border">
+                <p class="add-first">Deliver to</p>
+                <i class="fa-solid fa-location-dot"></i>
+                <p class="add-second">India</p>
+            </div>
